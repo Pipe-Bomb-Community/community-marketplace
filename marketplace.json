@@ -68,8 +68,8 @@
 			"id": "api-links",
 			"name": "API Links",
 			"description": "Provides quick-access links to API endpoints for tracks, artists and albums.",
-			"authorName": "eyezah",
-			"authorUrl": "https://github.com/eyezahhhh",
+			"authorName": "Pipe Bomb Community",
+			"authorUrl": "https://github.com/Pipe-Bomb-Community",
 			"url": "https://github.com/Pipe-Bomb-Community/api-links-plugin",
 			"repository": "https://github.com/Pipe-Bomb-Community/api-links-plugin"
 		},
@@ -81,6 +81,15 @@
 			"authorUrl": "https://github.com/eyezahhhh",
 			"url": "https://github.com/eyezahhhh/listenbrainz-plugin",
 			"repository": "https://github.com/eyezahhhh/listenbrainz-plugin"
+		},
+		{
+			"id": "release-radar",
+			"name": "Release Radar",
+			"description": "Generates a playlist for each user full of new releases from saved artists.",
+			"authorName": "Pipe Bomb Community",
+			"authorUrl": "https://github.com/Pipe-Bomb-Community",
+			"url": "https://github.com/eyezahhhh/release-radar-plugin",
+			"repository": "https://github.com/eyezahhhh/release-radar-plugin"
 		}
 	]
 }
